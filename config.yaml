@@ -1,0 +1,18 @@
+credentials:
+  usernames:
+    pmiranda:
+      email: "piero@jericorp.com"
+      name: "Piero Miranda"
+      password: "piero123"
+    atapia:
+      email: "angello@jericorp.com"
+      name: "Angello Tapia"
+      password: "ange123"
+
+cookie:
+  expiry_days: 1
+  key: "jericorp_key"
+  name: "jericorp_cookie"
+
+preauthorized:
+  emails: []
